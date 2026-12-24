@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karobar Saathi | کاروبار ساتھی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏪 Karobar Saathi</h1>
+    <p class="urdu">کاروبار ساتھی: آپ کی دکان کا AI مددگار</p>
+    <p class="sub">Offers, captions, signs and customer replies in Urdu + English</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label>Shop type / دکان کی قسم</label>
+      <select id="shopType">
+        <option>Bakery / بیکری</option>
+        <option>Tailor / درزی</option>
+        <option>Grocery / کریانہ</option>
+        <option>Mobile shop / موبائل شاپ</option>
+        <option>Salon / سیلون</option>
+        <option>Restaurant / ریسٹورنٹ</option>
+        <option>Clothes / کپڑوں کی دکان</option>
+        <option>Other / دیگر</option>
+      </select>
+
+      <label>Shop name / دکان کا نام</label>
+      <input id="shopName" type="text" placeholder="e.g. Al-Madina Bakers" maxlength="60" />
+
+      <label>What do you need? / آپ کو کیا چاہیے؟</label>
+      <select id="task">
+        <option value="promo">WhatsApp offer message / واٹس ایپ آفر</option>
+        <option value="caption">Instagram caption / انسٹاگرام کیپشن</option>
+        <option value="sign">Shop sign or poster text / بورڈ یا پوسٹر کا متن</option>
+        <option value="reply">Reply to a customer complaint / شکایت کا جواب</option>
+        <option value="pricing">Pricing advice / قیمت کا مشورہ</option>
+      </select>
+
+      <label>Details / تفصیل</label>
+      <textarea id="details" rows="4" maxlength="500"
+        placeholder="e.g. Eid cake sale, 20% off, 3 days only&#10;or: customer says the cake was late"></textarea>
+
+      <div class="row">
+        <select id="micLang">
+          <option value="ur-PK">🎤 Speak in Urdu</option>
+          <option value="en-US">🎤 Speak in English</option>
+        </select>
+        <button id="micBtn" class="ghost" type="button">Start mic</button>
+      </div>
+
+      <button id="generateBtn" class="primary" type="button">✨ Generate / تیار کریں</button>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section id="result" class="card hidden">
+      <h2 class="urdu">اردو</h2>
+      <div id="urduText" class="urdu-box" dir="rtl"></div>
+      <div class="actions">
+        <button class="small" data-act="copy-ur">Copy</button>
+        <button class="small" data-act="wa-ur">WhatsApp</button>
+        <button class="small" data-act="speak-ur">🔊 Listen</button>
+      </div>
+
+      <h2>English</h2>
+      <div id="engText" class="eng-box"></div>
+      <div class="actions">
+        <button class="small" data-act="copy-en">Copy</button>
+        <button class="small" data-act="wa-en">WhatsApp</button>
+        <button class="small" data-act="speak-en">🔊 Listen</button>
+      </div>
+
+      <div id="tipBox" class="tip urdu" dir="rtl"></div>
+
+      <h3>Change something? / تبدیلی کریں</h3>
+      <div class="row">
+        <input id="followInput" type="text" placeholder="e.g. make it shorter / اسے چھوٹا کریں" maxlength="200" />
+        <button id="followBtn" class="primary" type="button">Send</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made for the Bhimber AI Hackathon 2026 · AI can make mistakes, please check before using.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

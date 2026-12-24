@@ -1,0 +1,95 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #f1f8f4;
+  color: #1b2a22;
+  line-height: 1.5;
+}
+
+header {
+  background: linear-gradient(135deg, #0b6e4f, #14a76c);
+  color: #fff;
+  text-align: center;
+  padding: 28px 16px;
+}
+header h1 { font-size: 1.8rem; }
+header .sub { opacity: 0.9; font-size: 0.9rem; margin-top: 4px; }
+
+main { max-width: 640px; margin: 0 auto; padding: 16px; }
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+label { display: block; font-weight: 600; margin: 12px 0 6px; font-size: 0.9rem; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cfe3d8;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: #14a76c; }
+
+.row { display: flex; gap: 8px; margin-top: 10px; }
+.row > * { flex: 1; }
+.row button { flex: 0 0 auto; }
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.primary { background: #0b6e4f; color: #fff; width: 100%; margin-top: 14px; font-weight: 600; }
+.row .primary { width: auto; margin-top: 0; }
+.primary:disabled { opacity: 0.6; cursor: wait; }
+.ghost { background: #e4f3ea; color: #0b6e4f; }
+.small { background: #e4f3ea; color: #0b6e4f; padding: 7px 12px; font-size: 0.85rem; }
+
+.actions { display: flex; gap: 8px; margin: 8px 0 18px; flex-wrap: wrap; }
+
+.urdu, .urdu-box { font-family: "Noto Nastaliq Urdu", serif; }
+.urdu-box {
+  background: #f7fbf9;
+  border: 1px solid #d7ebe0;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 1.15rem;
+  line-height: 2.2;
+  white-space: pre-wrap;
+}
+.eng-box {
+  background: #f7fbf9;
+  border: 1px solid #d7ebe0;
+  border-radius: 10px;
+  padding: 14px;
+  white-space: pre-wrap;
+}
+.tip {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 10px;
+  padding: 10px 14px;
+  line-height: 2;
+  margin-bottom: 14px;
+}
+
+h2 { font-size: 1rem; margin: 6px 0; color: #0b6e4f; }
+h3 { font-size: 0.95rem; margin-top: 10px; }
+
+.status { margin-top: 10px; font-size: 0.9rem; min-height: 1.2em; }
+.status.error { color: #c62828; }
+.hidden { display: none; }
+
+footer { text-align: center; font-size: 0.75rem; color: #5b6b62; padding: 18px 12px 30px; }
